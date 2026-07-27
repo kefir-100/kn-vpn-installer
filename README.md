@@ -35,7 +35,7 @@ sudo bash kn-vpn-installer.sh
 Or download it directly on the server:
 
 ```bash
-curl -fsSLO https://raw.githubusercontent.com/kefir-100/kn-vpn-installer/main/kn-vpn-installer.sh
+curl -fsSLO https://raw.githubusercontent.com/kefir-100/kn-vpn-installer/master/kn-vpn-installer.sh
 sudo bash kn-vpn-installer.sh
 ```
 
